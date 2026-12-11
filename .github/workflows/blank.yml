@@ -10,5 +10,6 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: "8.9" }
       - run: gradle :watchface:assembleDebug
+        working-directory: MoonWatchFace
       - uses: actions/upload-artifact@v4
-        with: { name: moon-night-apk, path: watchface/build/outputs/apk/debug/*.apk }
+        with: { name: moon-night-apk, path: MoonWatchFace/watchface/build/outputs/apk/debug/*.apk }
